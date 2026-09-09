@@ -7,3 +7,7 @@
 因非大规模使用，脚本并没有采用打表的方法，而是使用普通的深度优先搜索算法来拆分手牌。
 
 体验地址: [立直麻将计算器](https://riichi.fyz666.xyz)
+
+建议使用小程序版：
+
+<image src="static/miniprogram.jpg" width=150>
